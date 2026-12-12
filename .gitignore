@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime data: created on first run
+db/*.db
+logs/*.log
+chroma_db/
+uploads/
