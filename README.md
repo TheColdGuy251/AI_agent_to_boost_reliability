@@ -36,9 +36,11 @@ Python, Flask, Flask-Login, SQLAlchemy + Alembic, SQLite, ChromaDB, Ollama
 pip install -r requirements.txt
 ollama pull dimweb/ilyagusev-saiga_llama3_8b:kto_v5_Q4_K
 ollama pull nomic-embed-text
-# положите документы .docx в папку docs/
+# положите документы .docx в папку docs/ (создаётся при первом запуске)
 python app.py            # http://127.0.0.1:5000
 ```
+
+Документы хакатона (СОП и ГОСТы) в репозиторий не входят: это материалы организаторов.
 
 ## Что я сделал бы иначе сейчас
 
@@ -50,7 +52,7 @@ python app.py            # http://127.0.0.1:5000
 - добавил проверку ответа по источникам и собственный набор вопросов для оценки качества.
 
 Эти улучшения есть в моих более поздних проектах:
-[HR-помощник](https://github.com/TheColdGuy251/HR_Helper) и «Почтовый аналитик».
+[HR-помощник](https://github.com/TheColdGuy251/HR_Helper) и [«Почтовый аналитик»](https://github.com/TheColdGuy251/mail-insight).
 
 ---
 
